@@ -435,7 +435,7 @@ elif page =='Heart Disease Prediction' :
             ann_model, ann_preprocessor = load_ann_resources(ann_path, preprocessor_path)
             ann_input = ann_preprocessor.transform(predicted_data).astype("float32")
             score = float(ann_model.predict(ann_input, verbose=0)[0, 0])
-            label = "Yes" if score >= 0.5 else "No"
+            label = "Yes" if score >= 0.5 else "Noooo"
 
             colA.metric("Experimental ANN score for Yes", f"{score:.3f}")
             colA.caption(f"Class at threshold 0.50: {label}. Demo only. Not a clinical risk estimate.")
